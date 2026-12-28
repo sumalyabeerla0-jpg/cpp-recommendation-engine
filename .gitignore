@@ -1,0 +1,54 @@
+# CMake / MSVC build output
+/build/
+/build-*/
+/out/
+/cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+*.vcxproj.user
+*.suo
+*.user
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.a
+*.so
+*.dylib
+
+# Local IDE state
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+/secrets/
+/credentials/
+/config.local.*
+*.pem
+*.key
+mysql_test.cpp
+mysql_test.*
+*credentials*.json
+*secrets*.json
+
+# Local artifacts / old versions
+/backup_v1/
+/backup_*/
+/logs/
+*.log
+*.zip
+*.7z
+*.dump
+*.bak
+*.tmp
